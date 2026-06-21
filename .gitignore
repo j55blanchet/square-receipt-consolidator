@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+/source_receipts/emls/*
+!/source_receipts/emls/.gitkeep
+/source_receipts/pngs/*
+!/source_receipts/pngs/.gitkeep
+
+/intermediate_files/htmls_from_emls/*
+/intermediate_files/png_from_emls/*
+
+/output/pngs_all/*
+!/output/pngs_all/.gitkeep
